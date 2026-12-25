@@ -229,7 +229,13 @@ For detailed Turkish documentation including:
 
 See: [PROJE_RAPORU_TESLIM.md](PROJE_RAPORU_TESLIM.md)
 
-## License
+## Lisans ve Atıf
+
+Copyright (c) 2025 Alperen Yağmur. **Tüm hakları saklıdır.**
+
+Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalanamaz, değiştirilemez, dağıtılamaz veya ticari amaçla kullanılamaz. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *Calc-Hang*, https://github.com/Nereplaa/Calc-Hang
 
 This project was developed as an educational assignment for Kocaeli Health and Technology University.
 
@@ -240,7 +246,7 @@ This project was developed as an educational assignment for Kocaeli Health and T
 
 ## Contributing
 
-This is an educational project. Feel free to fork and modify for learning purposes.
+This is an educational project. See [LICENSE](LICENSE) for usage terms.
 
 ## Acknowledgments
 
