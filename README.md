@@ -240,7 +240,6 @@ Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalana
 This project was developed as an educational assignment for Kocaeli Health and Technology University.
 
 **Student**: Alperen Yagmur  
-**Student ID**: 250502015  
 **Course**: Computer/Software Engineering  
 **Date**: November 2025
 

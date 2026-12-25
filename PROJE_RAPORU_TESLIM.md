@@ -6,7 +6,6 @@ BİLGİSAYAR/YAZILIM MÜHENDİSLİĞİ
 # CALC & HANG - İŞLEM YAP, HARFİ KURTAR OYUNU
 
 **Öğrenci:** Alperen Yağmur  
-**Numara:** 250502015  
 **Ders Sorumlusu:** Prof. Dr./Dr. Öğr. Üyesi Fulya Akdeniz  
 **Tarih:** 13.11.2025
 
