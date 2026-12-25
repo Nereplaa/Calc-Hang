@@ -28,7 +28,7 @@ calc-and-hang-game/
 ├── tests/
 │   └── test_calc_and_hang.py    # Comprehensive test suite (693 lines, 40+ tests)
 │
-├── PROJE_RAPORU_TESLIM.md        # Detailed project report (Turkish)
+├── PROJE_RAPORU.md               # Detailed project report (Turkish)
 ├── requirements.txt               # Python dependencies
 ├── scores.json                    # High scores storage (auto-generated)
 └── README.md                      # This file
@@ -227,7 +227,7 @@ For detailed Turkish documentation including:
 - Activity diagrams
 - Test scenarios and results
 
-See: [PROJE_RAPORU_TESLIM.md](PROJE_RAPORU_TESLIM.md)
+See: [PROJE_RAPORU.md](PROJE_RAPORU.md)
 
 ## Lisans ve Atıf
 
@@ -237,15 +237,12 @@ Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalana
 
 İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *Calc-Hang*, https://github.com/Nereplaa/Calc-Hang
 
-This project was developed as an educational assignment for Kocaeli Health and Technology University.
-
-**Student**: Alperen Yagmur  
-**Course**: Computer/Software Engineering  
+**Developer**: Alperen Yağmur  
 **Date**: November 2025
 
 ## Contributing
 
-This is an educational project. See [LICENSE](LICENSE) for usage terms.
+See [LICENSE](LICENSE) for usage terms.
 
 ## Acknowledgments
 

@@ -1,12 +1,6 @@
-T.C
-KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ 
-MÜHENDİSLİK VE DOĞA BİLİMLERİ FAKÜLTESİ
-BİLGİSAYAR/YAZILIM MÜHENDİSLİĞİ
-
 # CALC & HANG - İŞLEM YAP, HARFİ KURTAR OYUNU
 
-**Öğrenci:** Alperen Yağmur  
-**Ders Sorumlusu:** Prof. Dr./Dr. Öğr. Üyesi Fulya Akdeniz  
+**Geliştirici:** Alperen Yağmur  
 **Tarih:** 13.11.2025
 
 ---
@@ -17,7 +11,7 @@ BİLGİSAYAR/YAZILIM MÜHENDİSLİĞİ
 
 Bu projenin amacı, klasik adam asmaca oyununu matematiksel işlem çözme sistemiyle birleştirerek eğitici ve eğlenceli bir konsol uygulaması geliştirmektir.
 
-**Projede gerçekleştirilmesi beklenenler:**
+**Projenin hedefleri:**
 - Rastgele kelime ve kategori seçimi yapan sistem
 - Harf tahmin mekanizması
 - Dört temel matematiksel işlem (toplama, çıkarma, çarpma, bölme) entegrasyonu
@@ -253,7 +247,7 @@ Seçiminiz: _
 **Uygulama Nasıl Çalıştırılır:**
 
 1. Terminal/Komut İstemi'ni açın
-2. Proje klasörüne gidin: `cd ödev`
+2. Proje klasörüne gidin: `cd Calc-Hang`
 3. Oyunu çalıştırın: `python calc_and_hang_game.py`
 4. (Opsiyonel) Renkli mod için: `pip install colorama`
 
@@ -668,12 +662,7 @@ Test Kapsamı: %100
 
 ## 6. GITHUB BAĞLANTILARI
 
-*Not: Projeniz bir GitHub repository'sinde ise buraya linki ekleyebilirsiniz.*
-
-Örnek:
-```
-https://github.com/kullanici-adi/calc-and-hang-game
-```
+Kaynak kod: https://github.com/Nereplaa/Calc-Hang
 
 ---
 
